@@ -1,9 +1,9 @@
 ---
 layout:     post
 title:      "Term Of Use"
-date:       2020-9-1 8:00:00
+date:       2020-09-01 08:00:00
 author:     "Karthus"
-<!-- header-img: "img/post_header_bg.jpg" -->
+permalink: /2025/05/21/2020-9-1-TermsOfUse/
 tags:
     - iOS Term of Use
 ---

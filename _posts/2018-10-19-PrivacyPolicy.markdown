@@ -1,9 +1,9 @@
 ---
 layout:     post
 title:      "隐私政策"
-date:       2018-10-19 8:00:00
+date:       2018-10-19 08:00:00
 author:     "Karthus"
-<!-- header-img: "img/post_header_bg.jpg" -->
+permalink: /2025/05/21/2018-10-19-PrivacyPolicy/
 tags:
     - ios隐私政策
 ---
