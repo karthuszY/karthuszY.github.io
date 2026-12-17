@@ -172,6 +172,20 @@
 </script>
 
 
+{% if page.url == '/' or page.url == '/index.html' %}
+<script>
+  // Anonymous homepage count only. No article URLs or visitor identifiers.
+  if (location.origin === 'https://karthuszy.github.io' && location.pathname === '/' &&
+      navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl &&
+      new URLSearchParams(location.search).get('notrack') !== '1') {
+    fetch('https://apps.mooyuu.tech/api/site-count', {
+      method: 'POST', body: 'blog_open', credentials: 'omit', referrerPolicy: 'no-referrer',
+      keepalive: true
+    }).catch(function () {});
+  }
+</script>
+{% endif %}
+
 <!-- Google Analytics -->
 {% if site.ga_track_id %}
 <script>

@@ -1,11 +1,11 @@
 # Site settings
 title: Karthus Blog
-SEOTitle: Karthus的博客 | Kathus Blog
+SEOTitle: Karthus 的博客 | Karthus Blog
 header-img: img/home-bg.jpg
 email: karthuszy@gmail.com
-description: "better"
+description: "Karthus 的 iOS 开发笔记，记录 WebView 通信、Core Animation 动画与自定义控件的实现。"
 keyword: "ios"
-url: "https://karthuszy.github.io/" # your host, for absolute URL
+url: "https://karthuszy.github.io"
 baseurl: "" # for example, '/blog' if your blog hosted on 'host/blog'
 
 # SNS settings
@@ -35,7 +35,7 @@ anchorjs: true # if you want to customize anchor. check out line:181 of `post.ht
 
 # Gems
 # from PR#40, to support local preview for Jekyll 3.0
-gems: [jekyll-paginate]
+plugins: [jekyll-paginate, jekyll-sitemap]
 
 # Markdown settings
 # replace redcarpet to kramdown,
@@ -58,7 +58,7 @@ duoshuo_share: true # set to false if you want to use Comment without Sharing
 # ba_track_id: [your track id]
 
 # Google Analytics
-ga_track_id: "UA-49627206-1" # Format: UA-xxxxxx-xx
+ga_track_id: false
 ga_domain: karthus1100.github.io
 
 # Sidebar settings
